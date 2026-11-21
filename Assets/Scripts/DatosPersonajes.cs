@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// Deja crear directamente un nuevo personaje con este cod desde create -> Juego -> Personaje.
+// Esta clase deja crear directamente un nuevo personaje desde create -> Juego -> Personaje.
 [CreateAssetMenu(
     fileName = "NuevoPersonaje",
     menuName = "Juego/Personaje"

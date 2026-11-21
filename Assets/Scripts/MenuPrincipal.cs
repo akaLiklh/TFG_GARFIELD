@@ -51,7 +51,6 @@ public class MenuPrincipal : MonoBehaviour
 
     private void Jugar()
     {
-        Debug.Log("Has pulsado JUGAR");
         botones.style.display = DisplayStyle.None;
         pantallaPartida.style.display = DisplayStyle.Flex;
     }
@@ -75,8 +74,7 @@ public class MenuPrincipal : MonoBehaviour
     // Apaga el menú principal y enciende el de opciones.
     private void MostrarAjustes()
     {
-        menuOpciones.SetActive(true);
-        gameObject.SetActive(false);
+        menuOpciones.GetComponent<MenuOpciones>().Abrir(gameObject);
     }
 
     // Apaga el menú principal y enciende el de logros.
