@@ -1,0 +1,16 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/EstilosInterfaz/EstilosBotones.uss?fileID=7433441132597879392&amp;guid=a765a3d73d871dc47a22535571a1042c&amp;type=3#EstilosBotones" />
+    <ui:VisualElement name="Fondo" style="flex-grow: 1; align-items: center; justify-content: center; background-color: rgba(5, 7, 12, 0.6); color: rgb(240, 230, 180); -unity-font: url(&quot;project://database/Assets/Arte/UI/Prince%20Valiant.ttf?fileID=12800000&amp;guid=3df356ab79fc69844ac6cb83cdfdb6e9&amp;type=3#Prince Valiant&quot;); -unity-font-definition: initial;">
+
+        <ui:VisualElement name="Panel" style="padding: 20px 40px 30px 40px; background-color: rgba(24, 16, 13, 0.95); border-width: 3px; border-color: rgb(106, 84, 37); border-radius: 10px; align-items: center;">
+
+            <ui:Label text="¿Seguro que quieres salir?" name="txtPregunta" style="font-size: 36px; text-shadow: 3px 3px 0 rgba(0, 0, 0, 0.9); margin-bottom: 20px;" />
+
+            <ui:VisualElement name="Botones" style="flex-direction: row;">
+                <ui:Button text="Sí" name="bSi" class="boton" />
+                <ui:Button text="No" name="bNo" class="boton" />
+            </ui:VisualElement>
+
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
