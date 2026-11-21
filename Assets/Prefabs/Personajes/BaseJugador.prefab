@@ -12,7 +12,6 @@ GameObject:
   - component: {fileID: 20483590222888219}
   - component: {fileID: 7489457884935480535}
   - component: {fileID: 7493989521182942311}
-  - component: {fileID: 527155691526887547}
   - component: {fileID: 3062076777967293973}
   m_Layer: 6
   m_Name: BaseJugador
@@ -103,7 +102,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 0
+  m_GravityScale: 3
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -150,18 +149,6 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.5, y: 1}
   m_Direction: 0
---- !u!114 &527155691526887547
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6423200495319075614}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 25e7c3d5452b2434cbd1b9addf26d714, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &3062076777967293973
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -174,4 +161,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d51ebf68d7f07484a8bd0e5c34d5e736, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  speed: 5
+  datos: {fileID: 11400000, guid: 6e816ea2fd0e63047b19422ade8c48c9, type: 2}
