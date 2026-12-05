@@ -1,10 +1,12 @@
 .titulo {
-    -unity-font: url("project://database/Assets/Arte/UI/Prince%20Valiant.ttf?fileID=12800000&guid=3df356ab79fc69844ac6cb83cdfdb6e9&type=3#Prince Valiant");
-    -unity-font-definition: initial;
-    font-size: 56px;
-    color: rgb(240, 230, 180);
+    -unity-font-definition: url("project://database/Assets/Assets/Arte/UI/alagard.ttf?fileID=12800000&guid=6304695157e777e459fc817b111e64cb&type=3#alagard");
+    font-size: 48px;
+    color: rgb(216, 193, 134);
     -unity-text-align: middle-center;
-    text-shadow: 3px 3px 0 rgba(0, 0, 0, 0.9);
+    -unity-text-outline-width: 0.25px;
+    -unity-text-outline-color: rgb(28, 20, 14);
+    text-shadow: 3px 3px 0 rgb(28, 20, 14);
+    letter-spacing: 2px;
     margin-top: 50px;
     margin-bottom: 15px;
 }
@@ -13,10 +15,16 @@
     flex-grow: 1;
     width: 60%;
     align-self: center;
-    background-color: rgba(10, 10, 15, 0.75);
-    border-width: 2px;
-    border-color: rgb(159, 159, 106);
-    border-radius: 6px;
+    background-color: rgba(11, 14, 21, 0.88);
+    border-radius: 0;
+    border-top-width: 3px;
+    border-left-width: 3px;
+    border-right-width: 3px;
+    border-bottom-width: 5px;
+    border-top-color: rgb(240, 224, 172);
+    border-left-color: rgb(216, 193, 134);
+    border-right-color: rgb(150, 120, 70);
+    border-bottom-color: rgb(110, 86, 48);
     padding: 12px;
 }
 
@@ -26,10 +34,10 @@
     min-height: 80px;
     margin-bottom: 8px;
     padding: 10px 14px;
-    background-color: rgba(0, 0, 0, 0.5);
+    background-color: rgba(0, 0, 0, 0.45);
+    border-radius: 0;
     border-left-width: 4px;
-    border-left-color: rgb(159, 159, 106);
-    border-radius: 4px;
+    border-left-color: rgb(150, 120, 70);
 }
 
 .logro-icono {
@@ -41,19 +49,17 @@
 }
 
 .logro-nombre {
-    -unity-font: url("project://database/Assets/Arte/UI/Prince%20Valiant.ttf?fileID=12800000&guid=3df356ab79fc69844ac6cb83cdfdb6e9&type=3#Prince Valiant");
-    -unity-font-definition: initial;
-    font-size: 30px;
-    color: rgb(240, 230, 180);
-    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.9);
+    -unity-font-definition: url("project://database/Assets/Assets/Arte/UI/alagard.ttf?fileID=12800000&guid=6304695157e777e459fc817b111e64cb&type=3#alagard");
+    font-size: 32px;
+    color: rgb(216, 193, 134);
+    text-shadow: 2px 2px 0 rgb(28, 20, 14);
     margin-bottom: 2px;
 }
 
 .logro-descripcion {
-    -unity-font: url("project://database/Assets/Arte/UI/Prince%20Valiant.ttf?fileID=12800000&guid=3df356ab79fc69844ac6cb83cdfdb6e9&type=3#Prince Valiant");
-    -unity-font-definition: initial;
-    font-size: 22px;
-    color: rgb(180, 180, 140);
+    -unity-font-definition: url("project://database/Assets/Assets/Arte/UI/alagard.ttf?fileID=12800000&guid=6304695157e777e459fc817b111e64cb&type=3#alagard");
+    font-size: 16px;
+    color: rgb(170, 140, 85);
     white-space: normal;
 }
 
@@ -63,8 +69,8 @@
 }
 
 .desbloqueado {
-    background-color: rgba(60, 50, 20, 0.6);
-    border-left-color: rgb(240, 230, 180);
+    background-color: rgba(60, 48, 24, 0.6);
+    border-left-color: rgb(240, 224, 172);
 }
 
 .panel-logros .unity-scroller--vertical {
@@ -77,18 +83,18 @@
 .panel-logros .unity-base-slider__tracker {
     background-color: rgba(0, 0, 0, 0.6);
     border-width: 1px;
-    border-color: rgb(80, 80, 55);
-    border-radius: 5px;
+    border-color: rgb(110, 86, 48);
+    border-radius: 0;
 }
 
 .panel-logros .unity-base-slider__dragger {
-    background-color: rgb(159, 159, 106);
+    background-color: rgb(150, 120, 70);
     border-width: 0;
-    border-radius: 5px;
+    border-radius: 0;
 }
 
 .panel-logros .unity-base-slider__dragger:hover {
-    background-color: rgb(240, 230, 180);
+    background-color: rgb(216, 193, 134);
 }
 
 .panel-logros .unity-scroller__low-button {

@@ -2,43 +2,53 @@ using UnityEngine;
 using UnityEngine.UIElements;
 using UnityEngine.SceneManagement;
 
-// Usamos esta clase para que funcionen los botones del menú principal.
 public class MenuPrincipal : MonoBehaviour
 {
     public GameObject menuOpciones;
     public GameObject menuLogros;
     public GameObject menuConfirmacionSalir;
-
     private VisualElement botones;
     private Button bJugar;
     private Button bOpciones;
     private Button bLogros;
     private Button bSalir;
-
     private VisualElement pantallaPartida;
     private Button bNuevaPartida;
     private Button bCargarPartida;
     private Button bVolver;
+    private VisualElement titulo;
+    private VisualElement gato;
+    private static bool portadaVista = false;
 
-    // Conecta los botones a su función.
     private void OnEnable()
     {
         UIDocument uIDocument = GetComponent<UIDocument>();
         VisualElement root = uIDocument.rootVisualElement;
 
-        // Busca los botones por su nombre del UI Builder.
-        botones = root.Q("Botones");             
+        botones = root.Q("Botones");
         bJugar = root.Q<Button>("bJugar");
         bOpciones = root.Q<Button>("bOpciones");
         bLogros = root.Q<Button>("bLogros");
         bSalir = root.Q<Button>("bSalir");
-
         pantallaPartida = root.Q("PantallaPartida");
         bNuevaPartida = root.Q<Button>("bNuevaPartida");
         bCargarPartida = root.Q<Button>("bCargarPartida");
         bVolver = root.Q<Button>("bVolver");
+        titulo = root.Q("Titulo");
+        gato = root.Q("Gato");
 
-        // Qué hace cada botón al pulsarlo.
+        titulo.RegisterCallback<ClickEvent>(ClickPortada);
+        gato.RegisterCallback<ClickEvent>(ClickPortada);
+
+        if (portadaVista)
+        {
+            MostrarMenu();
+        }
+        else
+        {
+            OcultarMenu();
+        }
+
         bJugar.clicked += Jugar;
         bOpciones.clicked += MostrarAjustes;
         bLogros.clicked += MostrarLogros;
@@ -47,6 +57,32 @@ public class MenuPrincipal : MonoBehaviour
         bNuevaPartida.clicked += NuevaPartida;
         bCargarPartida.clicked += CargarPartida;
         bVolver.clicked += Volver;
+    }
+
+    private void ClickPortada(ClickEvent evt)
+    {
+        portadaVista = !portadaVista;
+
+        if (portadaVista)
+        {
+            MostrarMenu();
+        }
+        else
+        {
+            OcultarMenu();
+        }
+    }
+
+    private void MostrarMenu()
+    {
+        botones.style.display = DisplayStyle.Flex;
+        pantallaPartida.style.display = DisplayStyle.None;
+    }
+
+    private void OcultarMenu()
+    {
+        pantallaPartida.style.display = DisplayStyle.None;
+        botones.style.display = DisplayStyle.None;
     }
 
     private void Jugar()
@@ -68,33 +104,30 @@ public class MenuPrincipal : MonoBehaviour
 
     private void CargarPartida()
     {
-    
+
     }
 
-    // Apaga el menú principal y enciende el de opciones.
     private void MostrarAjustes()
     {
         menuOpciones.GetComponent<MenuOpciones>().Abrir(gameObject);
     }
 
-    // Apaga el menú principal y enciende el de logros.
     private void MostrarLogros()
     {
         menuLogros.SetActive(true);
         gameObject.SetActive(false);
     }
 
-    // Antes de salir, pregunta si está seguro.
     private void Salir()
     {
         menuConfirmacionSalir.SetActive(true);
         gameObject.SetActive(false);
     }
-
-
-    // Desconecta los botones de su función.
     private void OnDisable()
-    {
+    { 
+        titulo?.UnregisterCallback<ClickEvent>(ClickPortada);
+        gato?.UnregisterCallback<ClickEvent>(ClickPortada);
+
         bJugar.clicked -= Jugar;
         bOpciones.clicked -= MostrarAjustes;
         bLogros.clicked -= MostrarLogros;

@@ -1,8 +1,0 @@
-<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
-    <Style src="project://database/Assets/UI%20Toolkit/EstilosInterfaz/EstilosBotones.uss?fileID=7433441132597879392&amp;guid=a765a3d73d871dc47a22535571a1042c&amp;type=3#EstilosBotones" />
-    <ui:VisualElement name="Fondo" style="flex-grow: 1; background-color: rgb(0, 0, 0); align-items: center; justify-content: center;">
-        <ui:VisualElement name="Imagen" picking-mode="Ignore" style="width: 1280px; height: 720px; -unity-background-scale-mode: scale-to-fit;" />
-        <ui:Label name="txtSubtitulo" picking-mode="Ignore" text="" style="width: 1280px; margin-top: 30px; color: rgb(240, 230, 180); font-size: 34px; -unity-text-align: middle-center; white-space: normal;" />
-        <ui:Button name="bSaltar" text="Saltar" class="boton" style="position: absolute; right: 40px; bottom: 40px;" />
-    </ui:VisualElement>
-</ui:UXML>

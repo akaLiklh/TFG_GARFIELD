@@ -1,0 +1,140 @@
+.menu {
+    -unity-font-definition: url("project://database/Assets/Assets/Arte/UI/alagard.ttf?fileID=12800000&guid=6304695157e777e459fc817b111e64cb&type=3#alagard");
+    color: rgb(216, 193, 134);
+    font-size: 24px;
+}
+
+.titulo-menu {
+    -unity-font-definition: url("project://database/Assets/Assets/Arte/UI/alagard.ttf?fileID=12800000&guid=6304695157e777e459fc817b111e64cb&type=3#alagard");
+    font-size: 48px;
+    color: rgb(216, 193, 134);
+    -unity-text-align: middle-center;
+    -unity-text-outline-width: 0.25px;
+    -unity-text-outline-color: rgb(28, 20, 14);
+    text-shadow: 3px 3px 0 rgb(28, 20, 14);
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.texto {
+    -unity-font-definition: url("project://database/Assets/Assets/Arte/UI/alagard.ttf?fileID=12800000&guid=6304695157e777e459fc817b111e64cb&type=3#alagard");
+    font-size: 24px;
+    color: rgb(216, 193, 134);
+    text-shadow: 2px 2px 0 rgb(28, 20, 14);
+}
+
+.texto-secundario {
+    -unity-font-definition: url("project://database/Assets/Assets/Arte/UI/alagard.ttf?fileID=12800000&guid=6304695157e777e459fc817b111e64cb&type=3#alagard");
+    font-size: 24px;
+    color: rgb(170, 140, 85);
+    text-shadow: 2px 2px 0 rgb(28, 20, 14);
+}
+
+.panel {
+    background-color: rgba(11, 14, 21, 0.88);
+    border-radius: 0;
+    border-top-width: 3px;
+    border-left-width: 3px;
+    border-right-width: 3px;
+    border-bottom-width: 5px;
+    border-top-color: rgb(240, 224, 172);
+    border-left-color: rgb(216, 193, 134);
+    border-right-color: rgb(150, 120, 70);
+    border-bottom-color: rgb(110, 86, 48);
+    padding: 20px 40px 26px 40px;
+}
+
+.unity-button.boton {
+    background-color: rgba(11, 14, 21, 0.72);
+    background-image: none;
+    width: 230px;
+    height: 42px;
+    margin-top: 8px;
+    padding-top: 0;
+    padding-bottom: 4px;
+    border-radius: 0;
+    border-top-width: 3px;
+    border-left-width: 3px;
+    border-right-width: 3px;
+    border-bottom-width: 5px;
+    border-top-color: rgb(240, 224, 172);
+    border-left-color: rgb(216, 193, 134);
+    border-right-color: rgb(150, 120, 70);
+    border-bottom-color: rgb(110, 86, 48);
+    font-size: 24px;
+    color: rgb(216, 193, 134);
+    -unity-text-outline-width: 0.25px;
+    -unity-text-outline-color: rgb(28, 20, 14);
+    text-shadow: 2px 2px 0 rgb(28, 20, 14);
+    -unity-font-style: normal;
+    -unity-text-align: middle-center;
+    -unity-font-definition: url("project://database/Assets/Assets/Arte/UI/alagard.ttf?fileID=12800000&guid=6304695157e777e459fc817b111e64cb&type=3#alagard");
+    letter-spacing: 1px;
+    transition-property: background-color, color, border-color, translate;
+    transition-duration: 0.12s;
+}
+
+.unity-button.boton:enabled:hover {
+    background-color: rgba(40, 34, 24, 0.85);
+    background-image: none;
+    color: rgb(240, 224, 172);
+    border-top-color: rgb(255, 242, 200);
+    border-left-color: rgb(240, 224, 172);
+    border-right-color: rgb(180, 150, 90);
+    border-bottom-color: rgb(130, 104, 60);
+}
+
+.unity-button.boton:enabled:active,
+.unity-button.boton:enabled:hover:active {
+    background-color: rgba(6, 8, 12, 0.9);
+    background-image: none;
+    color: rgb(190, 165, 105);
+    border-top-color: rgb(110, 86, 48);
+    border-left-color: rgb(150, 120, 70);
+    border-right-color: rgb(216, 193, 134);
+    border-bottom-color: rgb(240, 224, 172);
+    border-top-width: 5px;
+    border-bottom-width: 3px;
+    translate: 0 2px;
+}
+
+.unity-button.boton:focus {
+    border-top-color: rgb(240, 224, 172);
+}
+
+.panel .unity-base-slider__tracker {
+    background-color: rgb(11, 14, 21);
+    border-color: rgb(150, 120, 70);
+    border-width: 2px;
+    border-radius: 0;
+}
+
+.panel .unity-base-slider__dragger {
+    background-color: rgb(216, 193, 134);
+    border-color: rgb(28, 20, 14);
+    border-width: 2px;
+    border-radius: 0;
+}
+
+.panel .unity-base-slider__dragger:hover {
+    background-color: rgb(240, 224, 172);
+}
+
+.panel .unity-base-slider__dragger-border {
+    display: none;
+}
+
+.panel .unity-toggle__checkmark {
+    width: 20px;
+    height: 20px;
+    background-image: none;
+    background-color: rgb(11, 14, 21);
+    border-color: rgb(150, 120, 70);
+    border-width: 2px;
+    border-radius: 0;
+}
+
+.panel .unity-toggle:checked .unity-toggle__checkmark {
+    background-image: none;
+    background-color: rgb(216, 193, 134);
+}

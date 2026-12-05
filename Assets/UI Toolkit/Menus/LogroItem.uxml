@@ -1,0 +1,11 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/Assets/UI%20Toolkit/EstilosInterfaz/EstiloBotones.uss?fileID=7433441132597879392&amp;guid=f8ebaa4c0608a4a41af36ca4fd364538&amp;type=3#EstiloBotones" />
+    <Style src="project://database/Assets/Assets/UI%20Toolkit/EstilosInterfaz/EstiloLogros.uss?fileID=7433441132597879392&amp;guid=39baa4616b3b47943a5a2e718a5b48b1&amp;type=3#EstiloLogros" />
+    <ui:VisualElement name="Fila" class="logro-fila menu">
+        <ui:VisualElement name="Icono" class="logro-icono" />
+        <ui:VisualElement name="Textos" style="flex-grow: 1; flex-shrink: 1;">
+            <ui:Label text="Nombre" name="Nombre" class="logro-nombre" />
+            <ui:Label text="Descripcion" name="Descripcion" class="logro-descripcion" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

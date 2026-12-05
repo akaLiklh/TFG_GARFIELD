@@ -1,0 +1,61 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/Assets/UI%20Toolkit/EstilosInterfaz/EstiloBotones.uss?fileID=7433441132597879392&amp;guid=f8ebaa4c0608a4a41af36ca4fd364538&amp;type=3#EstiloBotones" />
+    <ui:VisualElement name="Fondo" class="menu" style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; align-items: center; justify-content: center;">
+        <ui:VisualElement name="PantallaEleccion" style="align-items: center;">
+            <ui:Label text="Opciones" name="txtTituloOpciones" class="titulo-menu" />
+            <ui:VisualElement name="PanelEleccion" class="panel" style="align-items: center;">
+                <ui:Button text="Ajustes de juego" name="bAjustes" class="boton" />
+                <ui:Button text="Controles" name="bControles" class="boton" />
+                <ui:Button text="Volver" name="bVolver" class="boton" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="PantallaAjustes" style="display: none; align-items: center;">
+            <ui:Label text="Ajustes de juego" name="txtTituloAjustes" class="titulo-menu" />
+            <ui:VisualElement name="PanelAjustes" class="panel" style="width: 640px;">
+                <ui:VisualElement style="flex-direction: row; justify-content: space-between; align-items: center; margin-top: 10px;">
+                    <ui:Label text="Volumen general" class="texto" />
+                    <ui:Slider name="sVolumenGeneral" low-value="0" high-value="100" value="100" style="width: 240px;" />
+                </ui:VisualElement>
+                <ui:VisualElement style="flex-direction: row; justify-content: space-between; align-items: center; margin-top: 10px;">
+                    <ui:Label text="Musica" class="texto" />
+                    <ui:Slider name="sVolumenMusica" low-value="0" high-value="100" value="100" style="width: 240px;" />
+                </ui:VisualElement>
+                <ui:VisualElement style="flex-direction: row; justify-content: space-between; align-items: center; margin-top: 10px;">
+                    <ui:Label text="Efectos" class="texto" />
+                    <ui:Slider name="sVolumenEfectos" low-value="0" high-value="100" value="100" style="width: 240px;" />
+                </ui:VisualElement>
+                <ui:VisualElement style="flex-direction: row; justify-content: space-between; align-items: center; margin-top: 10px;">
+                    <ui:Label text="Pantalla completa" class="texto" />
+                    <ui:Toggle name="tPantallaCompleta" value="true" />
+                </ui:VisualElement>
+                <ui:Label name="txtGuardado" class="texto-secundario" style="height: 24px; margin-top: 16px; font-size: 16px; -unity-text-align: middle-center;" />
+                <ui:VisualElement style="flex-direction: row; justify-content: center;">
+                    <ui:Button text="Guardar" name="bGuardar" class="boton" style="margin-right: 15px;" />
+                    <ui:Button text="Volver" name="bVolver" class="boton" style="margin-left: 15px;" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="PantallaControles" style="display: none; align-items: center;">
+            <ui:Label text="Controles" name="txtTituloControles" class="titulo-menu" />
+            <ui:VisualElement name="PanelControles" class="panel" style="width: 640px;">
+                <ui:VisualElement style="flex-direction: row; justify-content: space-between; margin-top: 10px;">
+                    <ui:Label text="Moverse" class="texto" />
+                    <ui:Label text="A / D" class="texto-secundario" />
+                </ui:VisualElement>
+                <ui:VisualElement style="flex-direction: row; justify-content: space-between; margin-top: 10px;">
+                    <ui:Label text="Saltar" class="texto" />
+                    <ui:Label text="Espacio" class="texto-secundario" />
+                </ui:VisualElement>
+                <ui:VisualElement style="flex-direction: row; justify-content: space-between; margin-top: 10px;">
+                    <ui:Label text="Interactuar" class="texto" />
+                    <ui:Label text="E" class="texto-secundario" />
+                </ui:VisualElement>
+                <ui:VisualElement style="flex-direction: row; justify-content: space-between; margin-top: 10px;">
+                    <ui:Label text="Pausa" class="texto" />
+                    <ui:Label text="Esc" class="texto-secundario" />
+                </ui:VisualElement>
+                <ui:Button text="Volver" name="bVolver" class="boton" style="align-self: center; margin-top: 30px;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

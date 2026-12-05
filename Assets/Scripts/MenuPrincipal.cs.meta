@@ -1,9 +1,12 @@
 fileFormatVersion: 2
-guid: 6269412a3524a6b4487725bf85f33c75
+guid: fc7cf38119defcc47b71668e6dfb7529
 MonoImporter:
   externalObjects: {}
   serializedVersion: 2
-  defaultReferences: []
+  defaultReferences:
+  - menuOpciones: {fileID: 5979045420301977011, guid: 10faa4642f811f94cb49b758453d0166, type: 3}
+  - menuLogros: {fileID: 8301547995789822303, guid: a5b9d8b2dc178274ea131595252adfbc, type: 3}
+  - menuConfirmacionSalir: {fileID: 1523016282453685426, guid: bc8ac6689984ee44abc3d704317e3139, type: 3}
   executionOrder: 0
   icon: {instanceID: 0}
   userData: 

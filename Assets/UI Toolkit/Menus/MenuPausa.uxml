@@ -1,0 +1,11 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/Assets/UI%20Toolkit/EstilosInterfaz/EstiloBotones.uss?fileID=7433441132597879392&amp;guid=f8ebaa4c0608a4a41af36ca4fd364538&amp;type=3#EstiloBotones" />
+    <ui:VisualElement name="VisualElement" class="menu" style="flex-grow: 1; align-items: center; justify-content: center; background-color: rgba(5, 7, 12, 0.6);">
+        <ui:Label text="Pausa" class="titulo-menu" />
+        <ui:VisualElement name="Botones" class="panel" style="align-items: center;">
+            <ui:Button text="Reintentar" parse-escape-sequences="true" display-tooltip-when-elided="true" name="RestartButton" class="boton" />
+            <ui:Button text="Continuar" parse-escape-sequences="true" display-tooltip-when-elided="true" name="ResumeButton" class="boton" />
+            <ui:Button text="Salir" parse-escape-sequences="true" display-tooltip-when-elided="true" name="ExitMenuButton" class="boton" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
